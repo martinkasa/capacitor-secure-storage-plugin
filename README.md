@@ -2,14 +2,20 @@
 
 # capacitor-secure-storage-plugin
 
-Capacitor plugin for storing string values securly on iOS and Android.
+Capacitor plugin for storing string values securely on iOS and Android.
 
 ## How to install
 
-For Capacitor v8
+For Capacitor v9
 
 ```bash
 npm install capacitor-secure-storage-plugin
+```
+
+For Capacitor v8 - install with fixed version 0.14.2
+
+```bash
+npm install capacitor-secure-storage-plugin@0.14.2
 ```
 
 For Capacitor v7 - install with fixed version 0.12.0
@@ -50,7 +56,7 @@ npm install capacitor-secure-storage-plugin@0.5.1
 
 ## Usage
 
-### For Capacitor v3 & v4
+### For Capacitor v3 and newer
 
 In a component where you want to use this plugin add to or modify imports:
 
@@ -192,7 +198,7 @@ Values are stored in the iOS Keychain as generic passwords under the `cap_sec` s
 
 Values are accessible only after the device has been unlocked for the first time after a reboot. Any keychain failure other than a missing key (e.g. reading while the app runs in the background before the first unlock) rejects with message `Keychain error <OSStatus>: <description>` and `code` set to the OSStatus, e.g. `-25308` (`errSecInteractionNotAllowed`). Only a really missing key rejects with `Item with given key does not exist`.
 
-After reinstalling an app, the data stored in the keychain are not deleted automatically. To clear the data the following code has to be added to AppDelegate.swift. This is just an example, there are multiple ways how it can be achieved.
+After reinstalling an app, the data stored in the keychain are not deleted automatically. To clear the data the following code has to be added to `application(_:didFinishLaunchingWithOptions:)` in AppDelegate.swift (with Capacitor 9 the AppDelegate is still there, attached to the SwiftUI `App` via `@UIApplicationDelegateAdaptor`). This is just an example, there are multiple ways how it can be achieved.
 
 ```swift
 import Security
@@ -215,9 +221,6 @@ if !UserDefaults.standard.bool(forKey: "firstTimeLaunchOccurred") {
 ### Android
 
 On Android it is implemented by AndroidKeyStore and SharedPreferences. Source: [Apriorit](https://www.apriorit.com/dev-blog/432-using-androidkeystore)
-
-> **Warning**
-> For Android API < 18 values are stored as simple base64 encoded strings.
 
 #### Auto Backup
 

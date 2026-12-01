@@ -1,3 +1,10 @@
+## v0.15.0
+
+- migrate to capacitor 9.0 (iOS 16+, Android minSdk 26 / compileSdk 37, AGP 9.4.1, Gradle 9.8.2)
+- SPM: depend on `ionic-team/capacitor` instead of `capacitor-swift-pm`, drop the unused `Cordova` product
+- update TestApp to capacitor 9
+- README: document iOS 16 / Android API 26 requirements, remove outdated Android API < 18 warning
+
 ## v0.14.2
 
 - Android: values that cannot be decrypted (e.g. restored by Auto Backup after reinstall) are removed when read, so they no longer stay in `keys()` and can't block `remove()`
