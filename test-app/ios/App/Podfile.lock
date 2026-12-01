@@ -1,22 +1,19 @@
 PODS:
-  - Capacitor (8.6.2):
-    - CapacitorCordova
-  - CapacitorApp (8.1.2):
+  - Capacitor (9.0.0)
+  - CapacitorApp (9.0.2):
     - Capacitor
-  - CapacitorCordova (8.6.2)
-  - CapacitorHaptics (8.0.2):
+  - CapacitorHaptics (9.0.0):
     - Capacitor
-  - CapacitorKeyboard (8.0.6):
+  - CapacitorKeyboard (9.0.0):
     - Capacitor
-  - CapacitorSecureStoragePlugin (0.14.1):
+  - CapacitorSecureStoragePlugin (0.14.2):
     - Capacitor
-  - CapacitorStatusBar (8.0.4):
+  - CapacitorStatusBar (9.0.2):
     - Capacitor
 
 DEPENDENCIES:
   - "Capacitor (from `../../node_modules/@capacitor/ios`)"
   - "CapacitorApp (from `../../node_modules/@capacitor/app`)"
-  - "CapacitorCordova (from `../../node_modules/@capacitor/ios`)"
   - "CapacitorHaptics (from `../../node_modules/@capacitor/haptics`)"
   - "CapacitorKeyboard (from `../../node_modules/@capacitor/keyboard`)"
   - CapacitorSecureStoragePlugin (from `../../..`)
@@ -27,8 +24,6 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capacitor/ios"
   CapacitorApp:
     :path: "../../node_modules/@capacitor/app"
-  CapacitorCordova:
-    :path: "../../node_modules/@capacitor/ios"
   CapacitorHaptics:
     :path: "../../node_modules/@capacitor/haptics"
   CapacitorKeyboard:
@@ -39,14 +34,13 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capacitor/status-bar"
 
 SPEC CHECKSUMS:
-  Capacitor: 0a406b8a50b1ddcfe49fbc5795515918d5294708
-  CapacitorApp: 7b7e43debe505bc61beedb83796aa1368c86078b
-  CapacitorCordova: 8e68a712e47128cf5b97e88b9c2b406b9b956b22
-  CapacitorHaptics: 296f771ecd89c7a1bd92a7b6826a7d268e2e70f5
-  CapacitorKeyboard: f9e85e685082e9f63404de15db4a4291448b0912
-  CapacitorSecureStoragePlugin: efe34ec4f1b12e88eb9355dc329e8dea0acfdff6
-  CapacitorStatusBar: ff844df1f126da6c4fbc4028272425fa3a91e7e3
+  Capacitor: 88101181d0a7c34bde39482f1a2b4f1e322c2658
+  CapacitorApp: 7a7b06d9bb54e629b82bc00257dc4ff129c6763e
+  CapacitorHaptics: 180b7d3726681c916015a89d56ea460f03d4d6d5
+  CapacitorKeyboard: e83f70475eba1ad40d04ea1bc91789a844058d76
+  CapacitorSecureStoragePlugin: f7b2d58818d8bada0a3915735c6c97ca03512f80
+  CapacitorStatusBar: d5438de431bd3b98883d4a465f28c44b801c83f4
 
-PODFILE CHECKSUM: 844be32f195738596944621aa99917ad1d3051af
+PODFILE CHECKSUM: 7c4528ab12b9cd93bf4af6161eb06b30736e6397
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
